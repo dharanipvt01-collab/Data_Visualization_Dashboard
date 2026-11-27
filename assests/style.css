@@ -1,0 +1,45 @@
+
+.stApp {
+    background-color: #f7f8fa;
+    color: #202124;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #ffffff;
+    border-right: 1px solid #e5e7eb;
+}
+
+.main-title {
+    font-size: 34px;
+    font-weight: 700;
+    color: #171717;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #777777;
+    font-size: 15px;
+}
+
+div[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid #e5e7eb;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+h1, h2, h3 {
+    color: #171717;
+}
+
+[data-testid="stFileUploader"] {
+    background: #ffffff;
+    padding: 15px;
+    border: 1px dashed #bdbdbd;
+    border-radius: 12px;
+}
